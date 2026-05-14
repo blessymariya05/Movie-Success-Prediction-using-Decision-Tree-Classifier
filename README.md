@@ -65,7 +65,7 @@ The model predicts movie success with good classification accuracy.
 Example output:
 
 ```python
-Accuracy: 85.50 %
+Accuracy: 99.4 %
 ```
 
 ---
