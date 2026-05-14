@@ -1,0 +1,2 @@
+# Movie-Success-Prediction-using-Decision-Tree-Classifier
+A Machine Learning project that predicts movie success using a Decision Tree Classifier based on features such as rating, votes, revenue, runtime, and metascore. The project includes data preprocessing, model training, prediction, accuracy evaluation, decision tree visualization, and feature importance analysis using Python and Scikit-learn.
